@@ -1,4 +1,3 @@
-Welcome to the jpa-concepts wiki!
 
 A maior dificuldade no desenvolvimento de software, por muitos anos foi a comunicação do paradigma orientado a objetos, com o banco de dados relacional.
 
